@@ -14,7 +14,7 @@ export default function Header() {
                 </div>
                 <div>
                     <span className="font-bold text-base tracking-tight text-slate-900" style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
-                        CogniLearn
+                        NeuroLearn
                     </span>
                     <span className="text-[10px] font-semibold text-indigo-500 ml-1.5 bg-indigo-50 px-1.5 py-0.5 rounded-full border border-indigo-100">v3.5</span>
                 </div>

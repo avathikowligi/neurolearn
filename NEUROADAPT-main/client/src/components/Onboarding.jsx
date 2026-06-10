@@ -111,7 +111,7 @@ export default function Onboarding() {
                     lineHeight: 1.05,
                     position: 'relative', zIndex: 1,
                 }}>
-                    CogniLearn
+                    NeuroLearn
                 </h1>
 
                 {/* Tagline */}

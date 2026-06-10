@@ -1,7 +1,7 @@
 {
-    "name": "cognilearn",
+    "name": "Neurolearn",
     "version": "1.0.0",
-    "description": "CogniLearn MERN — root runner",
+    "description": "NeuroLearn MERN — root runner",
     "scripts": {
         "start": "concurrently --names \"SERVER,CLIENT\" --prefix-colors \"bgBlue.bold,bgGreen.bold\" \"npm start --prefix server\" \"npm run dev --prefix client\""
     },

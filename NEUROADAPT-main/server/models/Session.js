@@ -2,6 +2,7 @@ const mongoose = require('mongoose');
 
 const sessionSchema = new mongoose.Schema({
   studentId:  { type: String, required: true },
+  userId:     { type: mongoose.Schema.Types.ObjectId, ref: 'User' }, // Reference if logged in
   mode:       { type: String, default: 'Neurotypical' },
   triggers:   { type: String, default: 'None' },
   timeSpent:  { type: String, default: '0m 0s' },
